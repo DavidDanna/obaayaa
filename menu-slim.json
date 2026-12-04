@@ -1,0 +1,605 @@
+{
+  "exists": true,
+  "plateItems": [
+    {
+      "id": "jollof-chicken",
+      "name": "Jollof Rice with Chicken",
+      "price": 25,
+      "available": false,
+      "description": "Classic Ghanaian party jollof rice served with seasoned fried chicken.",
+      "tags": [
+        "Jollof",
+        "Chicken",
+        "Rice"
+      ],
+      "category": "Jollof",
+      "image": "/images/jollof-chicken-plate.jpg"
+    },
+    {
+      "id": "jollof-fish",
+      "name": "Beef Jollof",
+      "price": 28,
+      "available": false,
+      "description": "Smoky jollof rice paired with a whole seasoned fried fish.",
+      "tags": [
+        "Jollof",
+        "Fish",
+        "Rice"
+      ],
+      "category": "Jollof",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1792367922/obaa-yaas-kitchen/menu/jollof-fish.png"
+    },
+    {
+      "id": "fufu-soup",
+      "name": "Fufu and Chicken Light Soup",
+      "price": 28,
+      "available": false,
+      "description": "Hand-pounded fufu served with a rich, aromatic chicken light soup.",
+      "tags": [
+        "Fufu",
+        "Soup",
+        "Chicken"
+      ],
+      "category": "Soup",
+      "image": "/images/fufu-kontomire.jpg"
+    },
+    {
+      "id": "red-red",
+      "name": "Red Red",
+      "price": 12,
+      "available": false,
+      "description": "Classic black-eyed peas stew in rich palm oil, served with sweet fried plantains.",
+      "tags": [
+        "Black Eye Peas",
+        "Plantain",
+        "Palm Oil"
+      ],
+      "category": "Specialty",
+      "image": "/images/red-red.jpg"
+    },
+    {
+      "id": "fried-rice-chicken",
+      "name": "Fried Rice with Chicken",
+      "price": 25,
+      "available": false,
+      "description": "Ghanaian-style fried rice served with seasoned fried chicken.",
+      "tags": [
+        "Fried Rice",
+        "Chicken"
+      ],
+      "category": "Fried Rice",
+      "image": "/images/fried-rice-plate.jpeg"
+    },
+    {
+      "id": "waakye-plate",
+      "name": "Waakye with Mixed Meat",
+      "price": 28,
+      "available": false,
+      "description": "Ghanaian rice and beans cooked together with sorghum leaves, served with stew and sides.",
+      "tags": [
+        "Waakye",
+        "Rice",
+        "Beans"
+      ],
+      "category": "Waakye",
+      "image": "/images/waakye.jpg"
+    },
+    {
+      "id": "plate-fufu-and-peanut-butter-soup-with-african-chicken--1788417616008",
+      "name": "Fufu and Peanut soup with mixed meat",
+      "price": 28,
+      "available": false,
+      "description": "Fufu with peanut butter soup with local African hard chicken ",
+      "tags": [
+        "Soup"
+      ],
+      "category": "Soup",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788417614/obaa-yaas-kitchen/menu/new-1788417613087.jpg"
+    },
+    {
+      "id": "plate-sobolo--1788440509402",
+      "name": "Sobolo ",
+      "price": 5,
+      "available": true,
+      "description": "Zobo ",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788440494/obaa-yaas-kitchen/menu/new-1788440491644.png"
+    },
+    {
+      "id": "plate-puff-puff--1788440590798",
+      "name": "Puff puff ",
+      "price": 5,
+      "available": true,
+      "description": "",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788440581/obaa-yaas-kitchen/menu/new-1788440579289.jpg"
+    },
+    {
+      "id": "plate-meat-pie--1788440697134",
+      "name": "Meat Pie ",
+      "price": 5,
+      "available": true,
+      "description": "Freshly baked meat Pie ",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788440673/obaa-yaas-kitchen/menu/new-1788440672203.jpg"
+    },
+    {
+      "id": "plate-fried-rice-with-fish-fillet--1788916745378",
+      "name": "Fried Rice with Fish fillet ",
+      "price": 28,
+      "available": false,
+      "description": "",
+      "tags": [
+        "Fried Rice"
+      ],
+      "category": "Fried Rice",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788916740/obaa-yaas-kitchen/menu/new-1788916740380.jpg"
+    },
+    {
+      "id": "plate-loaded-angwamo-1789027214622",
+      "name": "Loaded Angwamo",
+      "price": 28,
+      "available": false,
+      "description": "Braised Rice with fried eggs, sardine and corned beef beef. ",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1789026739/obaa-yaas-kitchen/menu/new-1789026737034.jpg"
+    },
+    {
+      "id": "plate-fufu-and-goat-light-soup-1789615080671",
+      "name": "Fufu and Goat Light Soup",
+      "price": 28,
+      "available": false,
+      "description": "Hand-pounded fufu with tender goat meat in a fragrant light soup.",
+      "tags": [
+        "Fufu",
+        "Soup",
+        "Goat"
+      ],
+      "category": "Soup",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1789615079/obaa-yaas-kitchen/menu/new-1789615076882.jpg"
+    },
+    {
+      "id": "plate-check-check--1789615133817",
+      "name": "Check Check ",
+      "price": 28,
+      "available": false,
+      "description": "Delicious street style Fried Rice with Chicken and salad ",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1789615105/obaa-yaas-kitchen/menu/new-1789615104494.jpg"
+    },
+    {
+      "id": "plate-shito-(spicy)-1790011791941",
+      "name": "Shito (spicy)",
+      "price": 20,
+      "available": false,
+      "description": "Hot home made pepper sauce",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1790011768/obaa-yaas-kitchen/menu/new-1790011765397.jpg"
+    },
+    {
+      "id": "plate-shito-(mild)-1790011851467",
+      "name": "Shito (mild)",
+      "price": 20,
+      "available": false,
+      "description": "Mild pepper sauce",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1790011833/obaa-yaas-kitchen/menu/new-1790011831519.jpg"
+    },
+    {
+      "id": "plate-rice-balls-with-groundnut-soup-with-goat-meat-1791454287204",
+      "name": "Riceballs with Peanut soup and mixed meat",
+      "price": 28,
+      "available": false,
+      "description": "Rice balls \u2022 Peanut butter soup ",
+      "tags": [
+        "Soup"
+      ],
+      "category": "Soup",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1791454248/obaa-yaas-kitchen/menu/new-1791454246055.jpg"
+    },
+    {
+      "id": "plate-white-rice-with-goat-lightsoup--1793875926542",
+      "name": "White Rice with Palm Nut soup ",
+      "price": 28,
+      "available": false,
+      "description": "Rice \u2022Goat meat \u2022Lightsoup ",
+      "tags": [
+        "Soup"
+      ],
+      "category": "Soup",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1793875894/obaa-yaas-kitchen/menu/new-1793875890810.jpg"
+    },
+    {
+      "id": "plate-fufu-with-palm-nut-soup,-mixed-meat-&-mackerel-fish-1795685302520",
+      "name": "Fufu with Palm nut soup, mixed meat & Mackerel Fish",
+      "price": 30,
+      "available": false,
+      "description": "Fufu \u2022 Palm Soup \u2022Mixed Meat \u2022 Mackerel Fish",
+      "tags": [
+        "Soup"
+      ],
+      "category": "Soup",
+      "image": "[embedded image omitted, 418911 chars]"
+    },
+    {
+      "id": "plate-extra-ball-of-fufu--1795764341296",
+      "name": "Extra ball of fufu ",
+      "price": 5,
+      "available": false,
+      "description": "Fufu ",
+      "tags": [
+        "Soup"
+      ],
+      "category": "Soup",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1795764314/obaa-yaas-kitchen/menu/new-1795764313096.jpg"
+    },
+    {
+      "id": "plate-banku-and-okro-with-mixed-meat--1796300914331",
+      "name": "Banku and Okro with Mixed meat ",
+      "price": 30,
+      "available": true,
+      "description": "Banku \u2022 Okro ",
+      "tags": [
+        "Fried Rice"
+      ],
+      "category": "Fried Rice",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1796300897/obaa-yaas-kitchen/menu/new-1796300894717.jpg"
+    },
+    {
+      "id": "plate-extra-ball-of-banku--1796301004363",
+      "name": "Extra ball of Banku ",
+      "price": 5,
+      "available": true,
+      "description": "",
+      "tags": [
+        "Fried Rice"
+      ],
+      "category": "Fried Rice",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1796301000/obaa-yaas-kitchen/menu/new-1796300998187.jpg"
+    }
+  ],
+  "trayItems": [
+    {
+      "id": "tray-jollof-plain",
+      "name": "Plain Jollof Tray",
+      "price": 55,
+      "available": false,
+      "description": "A full tray of smoky, perfectly seasoned Ghanaian party jollof rice.",
+      "tags": [
+        "Jollof",
+        "Tray",
+        "Vegetarian"
+      ],
+      "category": "Jollof",
+      "image": "/images/jollof-kebab-tray.jpeg"
+    },
+    {
+      "id": "tray-jollof-chicken",
+      "name": "Jollof with Chicken (Quarter Tray)",
+      "price": 45,
+      "available": false,
+      "description": "Jollof rice tray loaded with seasoned chicken pieces throughout.",
+      "tags": [
+        "Jollof",
+        "Chicken",
+        "Tray"
+      ],
+      "category": "Jollof",
+      "image": "/images/jollof-chicken-tray.jpeg"
+    },
+    {
+      "id": "tray-jollof-suya",
+      "name": "Jollof with Beef Plate ",
+      "price": 28,
+      "available": false,
+      "description": "Jollof rice tray with tender suya-spiced kebab meat \u2014 smoky and bold.",
+      "tags": [
+        "Jollof",
+        "Suya",
+        "Tray"
+      ],
+      "category": "Jollof",
+      "image": "/images/jollof-kebab-tray.jpeg"
+    },
+    {
+      "id": "tray-jollof-goat",
+      "name": "",
+      "price": 28,
+      "available": false,
+      "description": "Jollof rice tray with slow-cooked goat meat \u2014 the ultimate crowd pleaser.",
+      "tags": [
+        "Jollof",
+        "Goat",
+        "Tray"
+      ],
+      "category": "Jollof",
+      "image": "/images/jollof-chicken-tray.jpeg"
+    },
+    {
+      "id": "tray-fried-plain",
+      "name": "Plain Fried Rice Tray",
+      "price": 55,
+      "available": false,
+      "description": "A full tray of perfectly seasoned Ghanaian-style fried rice.",
+      "tags": [
+        "Fried Rice",
+        "Tray",
+        "Vegetarian"
+      ],
+      "category": "Fried Rice",
+      "image": "/images/fried-rice-plate.jpeg"
+    },
+    {
+      "id": "tray-fried-chicken",
+      "name": "Check check with chicken ",
+      "price": 26,
+      "available": false,
+      "description": "Fried rice tray with juicy seasoned chicken pieces.",
+      "tags": [
+        "Fried Rice",
+        "Chicken",
+        "Tray"
+      ],
+      "category": "Fried Rice",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1791141393/obaa-yaas-kitchen/menu/tray-fried-chicken.jpg"
+    },
+    {
+      "id": "tray-fried-suya",
+      "name": "Suya Fried Rice Tray",
+      "price": 75,
+      "available": false,
+      "description": "Fried rice tray with smoky suya-spiced meat.",
+      "tags": [
+        "Fried Rice",
+        "Suya",
+        "Tray"
+      ],
+      "category": "Fried Rice",
+      "image": "/images/fried-rice-plate.jpeg"
+    },
+    {
+      "id": "tray-egusi-rice",
+      "name": "White Rice with Egusi (Palava Sauce) ",
+      "price": 28,
+      "available": false,
+      "description": "Rich, hearty egusi stew served with a full tray of white rice.",
+      "tags": [
+        "Egusi",
+        "Soup",
+        "Tray"
+      ],
+      "category": "Specialty",
+      "image": "/images/egusi.webp"
+    },
+    {
+      "id": "tray-egusi-eba",
+      "name": "Eba with Egusi (Palava Sauce)",
+      "price": 30,
+      "available": false,
+      "description": "Egusi stew served with 5 balls of freshly made eba.",
+      "tags": [
+        "Egusi",
+        "Eba",
+        "Tray"
+      ],
+      "category": "Specialty",
+      "image": "/images/egusi.webp"
+    },
+    {
+      "id": "tray-chicken",
+      "name": "Jollof with Chicken (Quarter Tray)",
+      "price": 45,
+      "available": false,
+      "description": "A full tray of Obaa Yaa's perfectly seasoned, slow-cooked chicken.",
+      "tags": [
+        "Chicken",
+        "Tray"
+      ],
+      "category": "Specialty",
+      "image": "/images/jollof-chicken-tray.jpeg"
+    },
+    {
+      "id": "tray-goat",
+      "name": "Goat Tray",
+      "price": null,
+      "available": false,
+      "description": "Tender slow-cooked goat meat, seasoned the Ghanaian way.",
+      "tags": [
+        "Goat",
+        "Tray"
+      ],
+      "category": "Specialty",
+      "image": "/images/jollof-goat.jpg"
+    },
+    {
+      "id": "tray-waakye-plain",
+      "name": "Plain Waakye Tray",
+      "price": null,
+      "available": false,
+      "description": "A full tray of Ghanaian rice and beans cooked with sorghum leaves.",
+      "tags": [
+        "Waakye",
+        "Rice",
+        "Beans",
+        "Tray"
+      ],
+      "category": "Waakye",
+      "image": "/images/waakye.jpg"
+    },
+    {
+      "id": "tray-waakye-chicken",
+      "name": "Waakye with Chicken Tray",
+      "price": null,
+      "available": false,
+      "description": "Full waakye tray served with seasoned fried chicken.",
+      "tags": [
+        "Waakye",
+        "Chicken",
+        "Tray"
+      ],
+      "category": "Waakye",
+      "image": "/images/waakye.jpg"
+    },
+    {
+      "id": "tray-check-check-1788119360737",
+      "name": "Check check with goat meat ",
+      "price": 28,
+      "available": false,
+      "description": "Fried Rice,  chicken and salad",
+      "tags": [
+        "Fried Rice"
+      ],
+      "category": "Fried Rice",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788119287/obaa-yaas-kitchen/menu/new-1788119283634.jpg"
+    },
+    {
+      "id": "tray-goat-jollof-quarter-tray--1789333877163",
+      "name": "Goat Jollof Quarter Tray ",
+      "price": 55,
+      "available": false,
+      "description": "Jollof with seasoned goat meat ",
+      "tags": [
+        "Jollof"
+      ],
+      "category": "Jollof",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1789333853/obaa-yaas-kitchen/menu/new-1789333848889.jpg"
+    },
+    {
+      "id": "tray-chicken-jollof-plate--1789334418567",
+      "name": "Chicken Jollof plate ",
+      "price": 26,
+      "available": false,
+      "description": "",
+      "tags": [
+        "Jollof"
+      ],
+      "category": "Jollof",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1789334416/obaa-yaas-kitchen/menu/new-1789334411478.jpg"
+    },
+    {
+      "id": "tray-red-red--1791839565753",
+      "name": "Red Red ",
+      "price": 12,
+      "available": false,
+      "description": "Sumptuous beans in red oil  with fried plantain",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1791839563/obaa-yaas-kitchen/menu/new-1791839560721.jpg"
+    },
+    {
+      "id": "tray-white-rice-with-goat-meat-stew-and-salad--1791839897977",
+      "name": "White rice with goat meat stew and salad ",
+      "price": 28,
+      "available": false,
+      "description": "",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1791839896/obaa-yaas-kitchen/menu/new-1791839893982.jpg"
+    },
+    {
+      "id": "tray-white-rice-with-goat-meat-stew-and-salad-(quarter-tray)-1791840262066",
+      "name": "White Rice with goat meat stew and salad (Quarter Tray)",
+      "price": 65,
+      "available": false,
+      "description": "",
+      "tags": [
+        "Specialty"
+      ],
+      "category": "Specialty",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1791840255/obaa-yaas-kitchen/menu/new-1791840252905.jpg"
+    }
+  ],
+  "addOns": [
+    {
+      "id": "addon-meat-pie--1788769118717",
+      "name": "Meat Pie",
+      "price": 5,
+      "description": "",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788769116/obaa-yaas-kitchen/menu/addon-new-1788769114642.jpg",
+      "triggerItems": [],
+      "orderTypes": [
+        "plate",
+        "tray"
+      ],
+      "available": true
+    },
+    {
+      "id": "addon-puff-puff--1788769216971",
+      "name": "Puff Puff",
+      "price": 5,
+      "description": "",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1788769210/obaa-yaas-kitchen/menu/addon-new-1788769208310.jpg",
+      "triggerItems": [],
+      "orderTypes": [
+        "plate",
+        "tray"
+      ],
+      "available": true
+    },
+    {
+      "id": "addon-shito-spicy--1789616329948",
+      "name": "Shito (Spicy)",
+      "price": 20,
+      "description": "",
+      "image": "[embedded image omitted, 116119 chars]",
+      "triggerItems": [],
+      "orderTypes": [
+        "plate",
+        "tray"
+      ],
+      "available": false
+    },
+    {
+      "id": "addon-shito-(mild)--1789616372688",
+      "name": "Shito (Mild)",
+      "price": 20,
+      "description": "",
+      "image": "https://res.cloudinary.com/dx5tbpgob/image/upload/v1789616332/obaa-yaas-kitchen/menu/addon-new-1789616325649.jpg",
+      "triggerItems": [],
+      "orderTypes": [
+        "plate",
+        "tray"
+      ],
+      "available": false
+    },
+    {
+      "id": "addon-sobolo--1793567357220",
+      "name": "Sobolo",
+      "price": 5,
+      "description": "",
+      "image": "[embedded image omitted, 4762222 chars]",
+      "triggerItems": [],
+      "orderTypes": [
+        "plate",
+        "tray"
+      ],
+      "available": true
+    }
+  ],
+  "updatedAt": "2026-12-03T14:17:51.728Z"
+}
